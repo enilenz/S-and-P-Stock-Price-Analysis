@@ -13,6 +13,8 @@ from dataclasses import dataclass
 
 import streamlit as st
 
+from curl_cffi import requests as curl_requests
+
 
 """
 This process is carried out on apple stock aapl
@@ -45,8 +47,12 @@ class DataIngestion:
         logging.info("Data Ingestion has started")
         try:
      
-            sp500 = yf.Ticker(self.ticker.strip())
-            sp500 = sp500.history(period = "max")
+            #sp500 = yf.Ticker(self.ticker.strip())
+            #sp500 = sp500.history(period = "max")
+
+            session = curl_requests.Session(impersonate="chrome")
+            sp500 = yf.Ticker(self.ticker.strip(), session=session)
+            sp500 = sp500.history(period="max")
 
             if sp500.empty:
                 print("empty shii")
