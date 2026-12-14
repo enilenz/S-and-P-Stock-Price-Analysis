@@ -5,7 +5,7 @@ seaborn==0.13.2
 scikit-learn>=1.4.0
 Flask==3.0.3
 ipykernel==6.29.5
-yfinance==0.2.54
+yfinance>=0.2.65
 streamlit>=1.42.0
 dill==0.3.9
 curl_cffi
