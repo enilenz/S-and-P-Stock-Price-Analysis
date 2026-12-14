@@ -8,4 +8,5 @@ ipykernel==6.29.5
 yfinance==0.2.54
 streamlit==1.40.1
 dill==0.3.9
+curl_cffi
 #-e .
