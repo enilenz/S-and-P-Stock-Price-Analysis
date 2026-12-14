@@ -47,7 +47,7 @@ def ticker_dictionary():
         "Microsoft": "MSFT",
         "Nvidia": "NVDA",
         "Tesla": "TSLA",
-        "Facebook": "FB",
+        "Meta": "META",
         "Apple": "AAPL",
         "BlackRock": "BLK",
         "Dell": "DELL",
